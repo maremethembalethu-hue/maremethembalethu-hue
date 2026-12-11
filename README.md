@@ -2,7 +2,6 @@
 
 <p align="center">
   Interested in practical building alongside theory.<br>
-  Machine Learning · Cybersecurity · Algorithms
 </p>
 
 ---
